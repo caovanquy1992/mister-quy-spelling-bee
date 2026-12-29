@@ -1,0 +1,1967 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1F4E79">
+<title>Mister Quý English – Spelling Bee Practice</title>
+<meta name="description" content="Free Spelling Bee practice for Stage 1, Stage 2 and Stage 3: 50 words per Stage with audio, pictures and 3 practice modes. By Mister Quý English Classes.">
+<link rel="canonical" href="https://caovanquy1992.github.io/mister-quy-spelling-bee/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mister Quý English Classes">
+<meta property="og:title" content="Mister Quý English – Spelling Bee Practice">
+<meta property="og:description" content="Free Spelling Bee practice for Stage 1, Stage 2 and Stage 3: 50 words per Stage with audio, pictures and 3 practice modes. By Mister Quý English Classes.">
+<meta property="og:url" content="https://caovanquy1992.github.io/mister-quy-spelling-bee/">
+<meta property="og:image" content="https://caovanquy1992.github.io/mister-quy-spelling-bee/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mister Quý English Classes – Spelling Bee Practice for Stage 1, 2 and 3">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mister Quý English – Spelling Bee Practice">
+<meta name="twitter:description" content="Free Spelling Bee practice for Stage 1, Stage 2 and Stage 3: 50 words per Stage with audio, pictures and 3 practice modes. By Mister Quý English Classes.">
+<meta name="twitter:image" content="https://caovanquy1992.github.io/mister-quy-spelling-bee/og-image.png">
+<link rel="icon" type="image/png" href="logo.png">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, Helvetica, sans-serif;
+    color: #222; font-size: 18px; line-height: 1.45;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 560px; margin: 0 auto; padding: 16px 16px 40px; }
+  header { text-align: center; padding: 4px 0 4px; }
+  .brand-top { display: flex; flex-direction: column; align-items: center; gap: 2px; margin-bottom: 10px; }
+  .brand-top img { width: 170px; max-width: 60%; height: auto; display: block; }
+  .brand-name { color: #1F4E79; font-weight: 700; font-size: 16px; letter-spacing: .2px; }
+  .sitefoot { text-align: center; color: #8A8A8A; font-size: 14px; margin-top: 22px; padding-top: 12px; border-top: 1px solid #E3EAF2; }
+  h1 { color: #1F4E79; font-size: 26px; margin: 0 0 4px; line-height: 1.2; }
+  .sub { color: #555; font-size: 16px; margin: 0 0 12px; }
+  h2 { color: #1F4E79; font-size: 20px; margin: 0 0 8px; }
+  .card { border: 2px solid #D6E2EF; border-radius: 14px; padding: 14px; margin: 12px 0; }
+  .label { display: block; font-size: 15px; color: #555; margin-bottom: 6px; }
+  .sets { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  button {
+    font: inherit; cursor: pointer; border-radius: 12px; border: 2px solid #1F4E79;
+    background: #fff; color: #1F4E79; min-height: 52px; padding: 10px 16px;
+    font-weight: 600; touch-action: manipulation; -webkit-tap-highlight-color: transparent;
+  }
+  button:disabled { opacity: .4; cursor: default; }
+  button.primary { background: #1F4E79; color: #fff; }
+  button.set { font-size: 15px; padding: 8px 4px; min-height: 46px; white-space: nowrap; }
+  button.set.on { background: #1F4E79; color: #fff; }
+  button.tricky { grid-column: 1 / -1; font-size: 16px; }
+  .modes button.on { background: #1F4E79; color: #fff; }
+  .hint { color: #555; font-size: 16px; margin: 10px 0 0; }
+  .count { color: #555; font-size: 16px; margin: 0 0 6px; }
+  .bigword {
+    text-align: center; font-size: 44px; font-weight: 700; color: #1F4E79;
+    letter-spacing: 3px; padding: 14px 0; word-break: break-word; min-height: 80px;
+  }
+  .bigword.hidden { color: #777; letter-spacing: 4px; }
+  .sentence { text-align: center; font-size: 21px; margin: 0 0 12px; }
+  .listen {
+    display: block; width: 100%; font-size: 24px; min-height: 68px; margin: 8px 0 12px;
+  }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .row button { flex: 1 1 40%; }
+  input[type=text] {
+    font: inherit; font-size: 24px; width: 100%; min-height: 56px; padding: 8px 12px;
+    border: 2px solid #1F4E79; border-radius: 12px; color: #222; background: #fff;
+  }
+  .feedback { margin-top: 10px; font-size: 22px; font-weight: 700; }
+  .ok { color: #1E7B34; }
+  .bad { color: #C0392B; }
+  .letters { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 4px; }
+  .letters span {
+    display: inline-block; min-width: 28px; text-align: center; font-size: 28px;
+    font-family: Menlo, Consolas, monospace; padding: 2px 4px; border-bottom: 4px solid;
+  }
+  .letters .same { color: #1E7B34; border-color: #1E7B34; }
+  .letters .wrong { color: #C0392B; border-color: #C0392B; }
+  .letters .extra { color: #C0392B; border-color: #C0392B; text-decoration: line-through; }
+  .small { color: #555; font-size: 15px; margin-top: 6px; }
+  .score { font-size: 18px; font-weight: 600; color: #1F4E79; margin-top: 12px; }
+  .paper { border-top: 1px dashed #B8C9DB; margin-top: 14px; padding-top: 10px; }
+  details { margin-top: 18px; border: 2px solid #D6E2EF; border-radius: 14px; padding: 10px 14px; }
+  summary { color: #1F4E79; font-weight: 700; font-size: 18px; cursor: pointer; min-height: 40px; padding: 6px 0; }
+  table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 16px; }
+  th, td { text-align: left; padding: 6px 4px; border-bottom: 1px solid #E3EAF2; vertical-align: top; }
+  th { color: #1F4E79; }
+  .footer { display: flex; justify-content: space-between; align-items: center; margin-top: 18px; gap: 8px; flex-wrap: wrap; }
+  .footer button { min-height: 44px; font-size: 15px; border-color: #9FB3C8; color: #555; }
+  .footer .brand { color: #777; font-size: 14px; }
+  .wordpic {
+    display: block; width: 100%; max-width: 300px; max-height: 170px; aspect-ratio: 16 / 10;
+    object-fit: cover; margin: 6px auto 8px; border-radius: 12px;
+    border: 2px solid #D6E2EF; background: #F4F8FC;
+  }
+  [hidden] { display: none !important; }
+
+  /* ---------- mode bar: 4 modes ---------- */
+  .modes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 10px; }
+  .modes button { flex: none; width: 100%; min-width: 0; padding: 8px 6px; font-size: 17px; line-height: 1.2; white-space: nowrap; }
+  @media (min-width: 520px) {
+    .modes { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .modes button { font-size: 15px; padding: 8px 2px; }
+  }
+  @media (max-width: 350px) { .modes button { font-size: 15px; } }
+
+  /* ---------- Missing Letters & Letter Tiles ---------- */
+  .gameinstr { text-align: center; color: #555; font-size: 16px; margin: 0 0 8px; }
+  .lrow {
+    --n: 6; --gap: 6px; --bw: 42px; --bh: 54px; --fs: 28px;
+    display: flex; flex-wrap: nowrap; justify-content: center; align-items: center; gap: var(--gap); margin: 12px 0 6px;
+  }
+  .lrow.compact { --gap: 4px; --bw: 36px; --fs: 25px; }
+  .lrow.tight { --gap: 3px; --bw: 32px; --bh: 50px; --fs: 22px; }
+  .lbox {
+    width: var(--bw, 42px); height: var(--bh, 54px); flex: 0 1 var(--bw, 42px); min-width: 0; border-radius: 10px;
+    display: inline-flex; align-items: center; justify-content: center;
+    font-size: var(--fs, 28px); font-weight: 700; line-height: 1; text-transform: lowercase;
+  }
+  .lbox.given { border: 2px solid #D6E2EF; background: #F4F8FC; color: #1F4E79; }
+  input.lbox.blank {
+    width: var(--bw, 42px); min-height: var(--bh, 54px); height: var(--bh, 54px); padding: 0; text-align: center;
+    font: inherit; font-size: var(--fs, 28px); font-weight: 700; color: #222; background: #fff;
+    border: 3px solid #1F4E79; border-radius: 10px; caret-color: #1F4E79;
+    -webkit-appearance: none; appearance: none;
+  }
+  input.lbox.blank:focus { outline: none; box-shadow: 0 0 0 4px #CFE0F2; }
+  input.lbox.blank.hinted { background: #FFF6D8; border-color: #C99A1E; color: #7A5A00; }
+  .lbox.good, input.lbox.blank.good { border: 3px solid #1E7B34; background: #E6F4EA; color: #1E7B34; }
+  .lbox.bad, input.lbox.blank.bad { border: 3px solid #C0392B; background: #FBEAE7; color: #C0392B; }
+  .lbox.slot {
+    border: 2px dashed #9FB3C8; border-bottom: 4px solid #1F4E79; background: #fff; color: #1F4E79;
+    padding: 0; min-height: 54px;
+  }
+  .lbox.slot.filled { border-style: solid; border-width: 2px; border-bottom-width: 4px; background: #EAF2FB; cursor: pointer; }
+  .lbox.slot.good { border: 3px solid #1E7B34; background: #E6F4EA; color: #1E7B34; }
+  .lbox.slot.bad { border: 3px solid #C0392B; background: #FBEAE7; color: #C0392B; }
+  .tilebank {
+    display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 10px 0 4px;
+    padding: 12px 8px; min-height: 78px; border-radius: 12px; background: #F4F8FC; border: 2px solid #E3EAF2;
+  }
+  button.tile {
+    width: 48px; height: 54px; min-height: 54px; padding: 0; flex: 0 0 auto;
+    font-size: 28px; font-weight: 700; line-height: 1; text-transform: lowercase;
+    background: #fff; border: 2px solid #1F4E79; border-bottom-width: 4px; border-radius: 10px;
+    box-shadow: 0 1px 0 rgba(31,78,121,.15);
+  }
+  button.tile:active { transform: translateY(1px); }
+  .tilebank .empty { color: #8A8A8A; font-size: 15px; align-self: center; }
+  .gamefb { text-align: center; min-height: 10px; }
+  .gamefb .feedback { margin-top: 8px; }
+  .answer-reveal {
+    text-align: center; font-size: 30px; font-weight: 700; color: #1F4E79; letter-spacing: 3px;
+    margin-top: 6px; word-break: break-word;
+  }
+  .answer-reveal small { display: block; font-size: 15px; font-weight: 600; color: #555; letter-spacing: 0; }
+  .gamescore { text-align: center; }
+  .summary { text-align: center; padding: 6px 0; }
+  .summary .sumscore { font-size: 52px; font-weight: 700; color: #1F4E79; line-height: 1.1; margin: 6px 0; }
+  .summary .summsg { font-size: 19px; margin: 0 0 8px; }
+  .summary .missed { font-size: 16px; color: #555; margin: 4px 0 6px; }
+  .summary .missed b { color: #C0392B; }
+  .row button.good-btn { background: #1E7B34; border-color: #1E7B34; color: #fff; }
+  @media (max-width: 380px) {
+    .lrow { --bw: 38px; --bh: 50px; --fs: 26px; }
+    .lrow.compact { --bw: 34px; }
+    .lrow.tight { --bw: 30px; }
+    input.lbox.blank { min-height: var(--bh, 50px); }
+    .lbox.slot { min-height: var(--bh, 50px); }
+    button.tile { width: 44px; height: 50px; min-height: 50px; font-size: 26px; }
+    .lrow { gap: 5px; }
+  }
+
+  /* ---------- landing: choose a Stage ---------- */
+  .stagegrid { display: grid; gap: 12px; margin-top: 6px; }
+  button.stagebtn {
+    display: flex; flex-direction: column; align-items: flex-start; gap: 2px;
+    width: 100%; text-align: left; padding: 14px 18px; min-height: 76px;
+    background: #1F4E79; color: #fff; border-color: #1F4E79;
+  }
+  button.stagebtn .st-name { font-size: 24px; font-weight: 700; }
+  button.stagebtn .st-info { font-size: 15px; font-weight: 500; opacity: .92; }
+  .guide { margin: 4px 0 0; padding-left: 22px; color: #333; font-size: 16px; }
+  .guide li { margin: 4px 0; }
+  .stagebar { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin: 4px 0 6px; }
+  .stagebar button { min-height: 44px; font-size: 15px; padding: 6px 12px; }
+  .stagebar .stagepill {
+    background: #EAF1F8; color: #1F4E79; font-weight: 700; border-radius: 999px; padding: 6px 14px; font-size: 16px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand-top">
+      <img src="logo.png" alt="Mister Quý English Classes logo" width="480" height="341">
+      <div class="brand-name">Mister Quý English Classes</div>
+    </div>
+    <h1>Spelling Bee Practice</h1>
+    <p class="sub" id="pageSub">Stage 1 · Stage 2 · Stage 3</p>
+  </header>
+
+
+  <div id="homeView">
+    <div class="card">
+      <h2>Choose your Stage · Chọn Stage</h2>
+      <div class="stagegrid">
+        <button type="button" class="stagebtn" data-stage="1"><span class="st-name">Stage 1</span><span class="st-info">5 sets · Set K–O · 50 words</span></button>
+        <button type="button" class="stagebtn" data-stage="2"><span class="st-name">Stage 2</span><span class="st-info">5 sets · Set K–O · 50 words</span></button>
+        <button type="button" class="stagebtn" data-stage="3"><span class="st-name">Stage 3</span><span class="st-info">5 sets · Set K–O · 50 words</span></button>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Hướng dẫn luyện tập</h2>
+      <ol class="guide">
+        <li>Chọn Stage của con, sau đó chọn một Set từ K đến O.</li>
+        <li><b>Study</b>: xem từ, nghe và đọc câu ví dụ.</li>
+        <li><b>Missing Letters</b>: nghe và điền các chữ cái còn thiếu.</li>
+        <li><b>Letter Tiles</b>: nghe và chạm vào các ô chữ cái để ghép thành từ.</li>
+        <li><b>Practice</b>: nghe rồi gõ từ, hoặc viết ra giấy rồi tự kiểm tra.</li>
+        <li>Những từ con viết sai sẽ được lưu vào <b>Tricky Words</b> để luyện lại. Kết quả được lưu trên máy của con.</li>
+      </ol>
+    </div>
+  </div>
+
+  <div id="appView" hidden>
+  <div class="stagebar">
+    <button type="button" id="backStages">← All Stages</button>
+    <span class="stagepill" id="stagePill">Stage 1</span>
+  </div>
+  <div class="card">
+    <span class="label">Choose a set</span>
+    <div class="sets" id="sets"></div>
+    <div class="modes" id="modes">
+      <button type="button" data-mode="study">Study</button>
+      <button type="button" data-mode="missing">Missing Letters</button>
+      <button type="button" data-mode="tiles">Letter Tiles</button>
+      <button type="button" data-mode="practice">Practice</button>
+    </div>
+    <p class="hint" id="modeHint"></p>
+  </div>
+
+  <div class="card" id="studyCard">
+    <h2 id="studyTitle">Study</h2>
+    <p class="count" id="studyCount"></p>
+    <img class="wordpic" id="studyPic" alt="" hidden>
+    <div class="bigword" id="studyWord"></div>
+    <p class="sentence" id="studySentence"></p>
+    <button type="button" class="primary listen" id="studyListen">Listen</button>
+    <div class="row">
+      <button type="button" id="toggleWord">Hide word</button>
+    </div>
+    <div class="row">
+      <button type="button" id="studyPrev">Previous</button>
+      <button type="button" id="studyNext">Next</button>
+    </div>
+  </div>
+
+  <div class="card" id="practiceCard" hidden>
+    <h2 id="practiceTitle">Practice</h2>
+    <p class="count" id="practiceCount"></p>
+    <img class="wordpic" id="practicePic" alt="" hidden>
+    <p class="sentence" style="text-align:left">Press Listen, then spell the word.</p>
+    <button type="button" class="primary listen" id="practiceListen">Listen</button>
+
+    <label class="label" for="answer">Type the word</label>
+    <input type="text" id="answer" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" placeholder="Type here">
+    <div class="row">
+      <button type="button" class="primary" id="checkBtn">Check</button>
+    </div>
+    <div id="feedback" aria-live="polite"></div>
+
+    <div class="paper">
+      <p class="small" style="margin-top:0">Writing on paper? Write the word, then check it.</p>
+      <div class="row">
+        <button type="button" id="showAnswer">Show answer</button>
+      </div>
+      <div id="answerBox" hidden>
+        <div class="bigword" id="answerWord"></div>
+        <p class="sentence" id="answerSentence"></p>
+        <p style="text-align:center;margin:0">Did you spell it right?</p>
+        <div class="row">
+          <button type="button" id="gotRight">I got it right</button>
+          <button type="button" id="needPractice">I need more practice</button>
+        </div>
+        <div id="paperFeedback" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <div class="row">
+      <button type="button" id="practicePrev">Previous</button>
+      <button type="button" id="practiceNext">Next</button>
+    </div>
+    <div class="score" id="score"></div>
+    <p class="hint" id="finishMsg" hidden></p>
+  </div>
+
+  <div class="card" id="missingCard" hidden>
+    <div id="missingPlay">
+      <h2 id="missingTitle">Missing Letters</h2>
+      <p class="count" id="missingCount"></p>
+      <img class="wordpic" id="missingPic" alt="" hidden>
+      <button type="button" class="primary listen" id="missingListen">Listen</button>
+      <p class="gameinstr">Listen and look at the picture. Type the missing letters.</p>
+      <div class="lrow" id="missingRow" aria-label="Word with missing letters"></div>
+      <div class="row">
+        <button type="button" id="missingHint">Hint</button>
+        <button type="button" class="primary" id="missingCheck">Check</button>
+      </div>
+      <div class="gamefb" id="missingFeedback" aria-live="polite"></div>
+      <div class="row" id="missingAfter" hidden>
+        <button type="button" id="missingTry">Try Again</button>
+        <button type="button" class="primary" id="missingNext">Next</button>
+      </div>
+      <div class="score gamescore" id="missingScore"></div>
+    </div>
+    <div class="summary" id="missingSummary" hidden></div>
+  </div>
+
+  <div class="card" id="tilesCard" hidden>
+    <div id="tilesPlay">
+      <h2 id="tilesTitle">Letter Tiles</h2>
+      <p class="count" id="tilesCount"></p>
+      <img class="wordpic" id="tilesPic" alt="" hidden>
+      <button type="button" class="primary listen" id="tilesListen">Listen</button>
+      <p class="gameinstr">Listen and look at the picture. Tap the letters to spell the word.</p>
+      <div class="lrow" id="tilesSlots" aria-label="Answer"></div>
+      <div class="tilebank" id="tilesBank" aria-label="Letters"></div>
+      <div class="row">
+        <button type="button" id="tilesClear">Clear</button>
+        <button type="button" class="primary" id="tilesCheck">Check</button>
+      </div>
+      <div class="gamefb" id="tilesFeedback" aria-live="polite"></div>
+      <div class="row" id="tilesAfter" hidden>
+        <button type="button" class="primary" id="tilesNext">Next</button>
+      </div>
+      <div class="score gamescore" id="tilesScore"></div>
+    </div>
+    <div class="summary" id="tilesSummary" hidden></div>
+  </div>
+
+  <details id="keyBox">
+    <summary>Parent answer key</summary>
+    <div id="keyBody"></div>
+  </details>
+
+  <div class="footer">
+    <button type="button" id="resetBtn">Reset progress</button>
+  </div>
+  </div>
+
+  <footer class="sitefoot">Mister Quý English Classes</footer>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  var STAGE_SETS = {
+    "1": {
+      "K": [
+        [
+          "cut",
+          "I cut the paper with scissors."
+        ],
+        [
+          "one",
+          "I have one brother."
+        ],
+        [
+          "boat",
+          "The boat is on the lake."
+        ],
+        [
+          "pear",
+          "The pear is green and sweet."
+        ],
+        [
+          "star",
+          "I can see a star in the sky."
+        ],
+        [
+          "happy",
+          "The little girl is happy."
+        ],
+        [
+          "catch",
+          "I can catch the ball."
+        ],
+        [
+          "carrot",
+          "The rabbit eats a carrot."
+        ],
+        [
+          "family",
+          "My family is big."
+        ],
+        [
+          "bicycle",
+          "I can ride my bicycle."
+        ]
+      ],
+      "L": [
+        [
+          "hit",
+          "I hit the ball with a bat."
+        ],
+        [
+          "two",
+          "I have two hands."
+        ],
+        [
+          "draw",
+          "I can draw a cat."
+        ],
+        [
+          "kick",
+          "I can kick the ball."
+        ],
+        [
+          "nose",
+          "My nose is small."
+        ],
+        [
+          "fruit",
+          "I like to eat fruit."
+        ],
+        [
+          "throw",
+          "I can throw the ball."
+        ],
+        [
+          "grapes",
+          "The grapes are purple."
+        ],
+        [
+          "dinner",
+          "We eat dinner at home."
+        ],
+        [
+          "computer",
+          "I play games on the computer."
+        ]
+      ],
+      "M": [
+        [
+          "ear",
+          "I hear with my ear."
+        ],
+        [
+          "four",
+          "I have four crayons."
+        ],
+        [
+          "sing",
+          "I can sing a song."
+        ],
+        [
+          "roll",
+          "I can roll the ball."
+        ],
+        [
+          "knee",
+          "My knee is on my leg."
+        ],
+        [
+          "dance",
+          "We dance to the music."
+        ],
+        [
+          "mouth",
+          "Open your mouth and say hello."
+        ],
+        [
+          "school",
+          "I go to school by bus."
+        ],
+        [
+          "finger",
+          "I have a ring on my finger."
+        ],
+        [
+          "shoulder",
+          "The bird is on my shoulder."
+        ]
+      ],
+      "N": [
+        [
+          "eye",
+          "My eye is brown."
+        ],
+        [
+          "five",
+          "I have five fingers on my hand."
+        ],
+        [
+          "read",
+          "I can read a book."
+        ],
+        [
+          "bird",
+          "The bird can fly."
+        ],
+        [
+          "write",
+          "I write with a pencil."
+        ],
+        [
+          "three",
+          "I have three apples."
+        ],
+        [
+          "crown",
+          "The king has a gold crown."
+        ],
+        [
+          "gloves",
+          "My gloves are warm."
+        ],
+        [
+          "yogurt",
+          "I eat yogurt for breakfast."
+        ],
+        [
+          "whiteboard",
+          "The teacher writes on the whiteboard."
+        ]
+      ],
+      "O": [
+        [
+          "toe",
+          "I have a sock on my toe."
+        ],
+        [
+          "nine",
+          "I am nine years old."
+        ],
+        [
+          "walk",
+          "I walk to school."
+        ],
+        [
+          "rock",
+          "The rock is big and grey."
+        ],
+        [
+          "seven",
+          "There are seven days in a week."
+        ],
+        [
+          "eight",
+          "I have eight crayons."
+        ],
+        [
+          "paint",
+          "I paint a picture."
+        ],
+        [
+          "bounce",
+          "I can bounce the ball."
+        ],
+        [
+          "noodles",
+          "I eat noodles for lunch."
+        ],
+        [
+          "strawberry",
+          "The strawberry is red and sweet."
+        ]
+      ]
+    },
+    "2": {
+      "K": [
+        [
+          "sun",
+          "The sun is bright."
+        ],
+        [
+          "key",
+          "I open the door with my key."
+        ],
+        [
+          "arm",
+          "I can raise my arm."
+        ],
+        [
+          "swan",
+          "The swan is white."
+        ],
+        [
+          "baker",
+          "The baker makes bread."
+        ],
+        [
+          "tablet",
+          "I read a book on my tablet."
+        ],
+        [
+          "jacket",
+          "My jacket is blue."
+        ],
+        [
+          "ostrich",
+          "The ostrich can run fast."
+        ],
+        [
+          "notebook",
+          "I write in my notebook."
+        ],
+        [
+          "spaceship",
+          "The spaceship flies into space."
+        ]
+      ],
+      "L": [
+        [
+          "sky",
+          "The sky is blue."
+        ],
+        [
+          "log",
+          "The frog is sitting on a log."
+        ],
+        [
+          "head",
+          "I wear a hat on my head."
+        ],
+        [
+          "bike",
+          "I ride my bike to school."
+        ],
+        [
+          "heart",
+          "This shape is a heart."
+        ],
+        [
+          "farmer",
+          "The farmer works on the farm."
+        ],
+        [
+          "parrot",
+          "The parrot has colourful feathers."
+        ],
+        [
+          "cheetah",
+          "The cheetah can run very fast."
+        ],
+        [
+          "calendar",
+          "I look at the calendar."
+        ],
+        [
+          "submarine",
+          "The submarine is under the water."
+        ]
+      ],
+      "M": [
+        [
+          "cave",
+          "The cave is dark."
+        ],
+        [
+          "crow",
+          "The crow is black."
+        ],
+        [
+          "mask",
+          "I wear a mask."
+        ],
+        [
+          "read",
+          "I like to read books."
+        ],
+        [
+          "earth",
+          "We live on the Earth."
+        ],
+        [
+          "gloves",
+          "I wear my gloves in winter."
+        ],
+        [
+          "helmet",
+          "I wear a helmet on my bike."
+        ],
+        [
+          "sundial",
+          "The sundial tells the time."
+        ],
+        [
+          "treasure",
+          "The treasure is in the box."
+        ],
+        [
+          "rectangle",
+          "This shape is a rectangle."
+        ]
+      ],
+      "N": [
+        [
+          "wind",
+          "The wind is strong today."
+        ],
+        [
+          "draw",
+          "I like to draw pictures."
+        ],
+        [
+          "sing",
+          "I like to sing songs."
+        ],
+        [
+          "city",
+          "The city is big and busy."
+        ],
+        [
+          "phone",
+          "I call Mum on the phone."
+        ],
+        [
+          "boots",
+          "I wear my boots in the rain."
+        ],
+        [
+          "jumper",
+          "I wear a warm jumper."
+        ],
+        [
+          "antelope",
+          "The antelope can run fast."
+        ],
+        [
+          "bookshop",
+          "We buy books in the bookshop."
+        ],
+        [
+          "spacesuit",
+          "The astronaut wears a spacesuit."
+        ]
+      ],
+      "O": [
+        [
+          "play",
+          "The children play in the park."
+        ],
+        [
+          "wave",
+          "I wave to my friend."
+        ],
+        [
+          "slide",
+          "I go down the slide."
+        ],
+        [
+          "write",
+          "I write with my pencil."
+        ],
+        [
+          "crater",
+          "The crater is on the moon."
+        ],
+        [
+          "insect",
+          "The insect is very small."
+        ],
+        [
+          "reporter",
+          "The reporter asks questions."
+        ],
+        [
+          "swimming",
+          "The children are swimming in the pool."
+        ],
+        [
+          "footsteps",
+          "I can see footsteps in the snow."
+        ],
+        [
+          "chimpanzee",
+          "The chimpanzee can climb trees."
+        ]
+      ]
+    },
+    "3": {
+      "K": [
+        [
+          "owl",
+          "The owl sleeps in the day and hunts at night."
+        ],
+        [
+          "dry",
+          "The desert is hot and dry."
+        ],
+        [
+          "warm",
+          "Wear a warm coat in winter."
+        ],
+        [
+          "tidy",
+          "My bedroom is clean and tidy."
+        ],
+        [
+          "baker",
+          "The baker makes fresh bread every morning."
+        ],
+        [
+          "ladder",
+          "The firefighter climbed up the ladder."
+        ],
+        [
+          "reptile",
+          "A snake is a reptile."
+        ],
+        [
+          "impolite",
+          "It is impolite to push in a queue."
+        ],
+        [
+          "February",
+          "February is the second month of the year."
+        ],
+        [
+          "architect",
+          "The architect designs new buildings."
+        ]
+      ],
+      "L": [
+        [
+          "bat",
+          "The bat flies at night."
+        ],
+        [
+          "cold",
+          "It is cold outside, so wear a jacket."
+        ],
+        [
+          "meal",
+          "Dinner is my favourite meal of the day."
+        ],
+        [
+          "heat",
+          "Heat the soup in a pan."
+        ],
+        [
+          "gecko",
+          "The gecko can climb up a wall."
+        ],
+        [
+          "stairs",
+          "We walk up the stairs to our classroom."
+        ],
+        [
+          "doctor",
+          "The doctor helps sick people."
+        ],
+        [
+          "unlucky",
+          "I was unlucky and lost my pencil."
+        ],
+        [
+          "necklace",
+          "My mum wears a gold necklace."
+        ],
+        [
+          "rattlesnake",
+          "The rattlesnake lives in the desert."
+        ]
+      ],
+      "M": [
+        [
+          "win",
+          "Our team wants to win the match."
+        ],
+        [
+          "cell",
+          "A cell is a very small part of a living thing."
+        ],
+        [
+          "sunny",
+          "It is sunny today, so we can play outside."
+        ],
+        [
+          "happy",
+          "The children are happy on their birthday."
+        ],
+        [
+          "elbow",
+          "I hurt my elbow when I fell off my bike."
+        ],
+        [
+          "weather",
+          "The weather is cold and windy today."
+        ],
+        [
+          "patient",
+          "Please be patient and wait for your turn."
+        ],
+        [
+          "musician",
+          "The musician plays the piano beautifully."
+        ],
+        [
+          "continent",
+          "Africa is a very big continent."
+        ],
+        [
+          "photographer",
+          "The photographer takes pictures of animals."
+        ]
+      ],
+      "N": [
+        [
+          "bear",
+          "The bear is big and strong."
+        ],
+        [
+          "push",
+          "Push the door to open it."
+        ],
+        [
+          "rainy",
+          "Take an umbrella on a rainy day."
+        ],
+        [
+          "lucky",
+          "I was lucky to find my lost key."
+        ],
+        [
+          "solve",
+          "Can you solve this maths problem?"
+        ],
+        [
+          "design",
+          "We design a new toy in class."
+        ],
+        [
+          "untidy",
+          "His bedroom is messy and untidy."
+        ],
+        [
+          "waterhole",
+          "The animals drink water at the waterhole."
+        ],
+        [
+          "eyelashes",
+          "Her eyelashes are long and dark."
+        ],
+        [
+          "granddaughter",
+          "My granddaughter visits me every Sunday."
+        ]
+      ],
+      "O": [
+        [
+          "left",
+          "Turn left at the traffic lights."
+        ],
+        [
+          "pull",
+          "Pull the rope to ring the bell."
+        ],
+        [
+          "windy",
+          "It is windy, so the trees are moving."
+        ],
+        [
+          "spine",
+          "The cactus has a sharp spine."
+        ],
+        [
+          "polite",
+          "It is polite to say please and thank you."
+        ],
+        [
+          "opposite",
+          "The bank is opposite the school."
+        ],
+        [
+          "rectangle",
+          "A rectangle has four sides."
+        ],
+        [
+          "pollution",
+          "Air pollution is bad for our health."
+        ],
+        [
+          "September",
+          "September is the ninth month of the year."
+        ],
+        [
+          "assignment",
+          "I finished my English assignment at home."
+        ]
+      ]
+    }
+  };
+  var NUMBERS = ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
+  var SET_IDS = ["K", "L", "M", "N", "O"];
+  var SETS = STAGE_SETS["1"];
+  var ALL = [];
+  var BY_KEY = {};
+  var stage = null;
+  var STORE_PREFIX = "mqSpellingBee_stage";
+  function buildWords() {
+    ALL.length = 0;
+    Object.keys(BY_KEY).forEach(function (k) { delete BY_KEY[k]; });
+    SET_IDS.forEach(function (s) {
+      SETS[s].forEach(function (pair, i) {
+        var nn = (i + 1 < 10 ? "0" : "") + (i + 1);
+        ALL.push({
+          key: s + (i + 1), set: s, n: i + 1, word: pair[0], sentence: pair[1],
+          file: "s" + stage + "/audio/Set" + s + "_" + nn + "_" + pair[0].toLowerCase() + ".mp3",
+          speak: "Number " + NUMBERS[i] + ". " + pair[0] + ". " + pair[1] + " " + pair[0] + "."
+        });
+      });
+    });
+    ALL.forEach(function (w) { BY_KEY[w.key] = w; });
+  }
+  var STORE = STORE_PREFIX + "1_v1";
+  var progress = { results: {}, tricky: [] };
+  function load() {
+    try {
+      var raw = window.localStorage.getItem(STORE);
+      if (raw) {
+        var p = JSON.parse(raw);
+        if (p && typeof p === "object") {
+          progress.results = p.results && typeof p.results === "object" ? p.results : {};
+          progress.tricky = Array.isArray(p.tricky) ? p.tricky.filter(function (k) { return BY_KEY[k]; }) : [];
+        }
+      }
+    } catch (e) { /* storage blocked: keep progress for this visit only */ }
+  }
+  function save() {
+    try { window.localStorage.setItem(STORE, JSON.stringify(progress)); } catch (e) { /* ignore */ }
+  }
+
+  var pick = "K";
+  var mode = "study";
+  var index = 0;
+  var showWord = true;
+
+  function $(id) { return document.getElementById(id); }
+  function esc(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+  function currentList() {
+    if (pick === "tricky") {
+      return progress.tricky.map(function (k) { return BY_KEY[k]; }).filter(Boolean);
+    }
+    return ALL.filter(function (w) { return w.set === pick; });
+  }
+  function setLabel() { return pick === "tricky" ? "Tricky Words" : "Set " + pick; }
+
+  /* ---------- audio ---------- */
+  var player = new Audio();
+  player.preload = "auto";
+  function speakFallback(text) {
+    try {
+      if (!("speechSynthesis" in window)) return;
+      window.speechSynthesis.cancel();
+      var u = new SpeechSynthesisUtterance(text);
+      u.lang = "en-GB";
+      u.rate = 0.85;
+      var voices = window.speechSynthesis.getVoices() || [];
+      for (var i = 0; i < voices.length; i++) {
+        if (String(voices[i].lang).replace("_", "-").toLowerCase().indexOf("en-gb") === 0) { u.voice = voices[i]; break; }
+      }
+      window.speechSynthesis.speak(u);
+    } catch (e) { /* no speech available */ }
+  }
+  function playWord(w) {
+    if (!w) return;
+    var fellBack = false;
+    function fallback() { if (!fellBack) { fellBack = true; speakFallback(w.speak); } }
+    try {
+      player.onerror = fallback;
+      var src = (window.SB_AUDIO && window.SB_AUDIO[w.file]) ? window.SB_AUDIO[w.file] : w.file;
+      if (player.getAttribute("data-src") !== src) {
+        player.src = src;
+        player.setAttribute("data-src", src);
+      } else {
+        try { player.currentTime = 0; } catch (e) { /* ignore */ }
+      }
+      var p = player.play();
+      if (p && typeof p.catch === "function") {
+        p.catch(function (err) {
+          if (err && err.name === "NotAllowedError") return;
+          fallback();
+        });
+      }
+    } catch (e) { fallback(); }
+  }
+
+  /* ---------- set picker ---------- */
+  function renderSets() {
+    var box = $("sets");
+    box.innerHTML = "";
+    SET_IDS.forEach(function (s) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "set" + (pick === s ? " on" : "");
+      b.textContent = "Set " + s;
+      b.setAttribute("aria-pressed", pick === s ? "true" : "false");
+      b.onclick = function () { pick = s; index = 0; resetPractice(); render(); };
+      box.appendChild(b);
+    });
+    if (progress.tricky.length > 0) {
+      var t = document.createElement("button");
+      t.type = "button";
+      t.className = "set tricky" + (pick === "tricky" ? " on" : "");
+      t.textContent = "Tricky Words (" + progress.tricky.length + ")";
+      t.setAttribute("aria-pressed", pick === "tricky" ? "true" : "false");
+      t.onclick = function () { pick = "tricky"; index = 0; resetPractice(); render(); };
+      box.appendChild(t);
+    } else if (pick === "tricky") {
+      pick = "K"; index = 0;
+    }
+  }
+
+  /* ---------- word pictures ---------- */
+  function setPic(id, w) {
+    var img = $(id);
+    var src = w ? "s" + stage + "/img/" + w.word.toLowerCase() + ".webp" : null;
+    img.onerror = function () { img.hidden = true; };
+    if (src) {
+      if (img.getAttribute("src") !== src) img.setAttribute("src", src);
+      img.alt = "";
+      img.hidden = false;
+    } else {
+      img.removeAttribute("src");
+      img.hidden = true;
+    }
+  }
+
+  /* ---------- study ---------- */
+  function hideInSentence(sentence, word) {
+    return sentence.replace(new RegExp(word, "gi"), "______");
+  }
+  function renderStudy(list) {
+    var w = list[index];
+    $("studyTitle").textContent = "Study · " + setLabel();
+    if (!w) return;
+    $("studyCount").textContent = "Word " + (index + 1) + " of " + list.length + (pick === "tricky" ? " · from Set " + w.set : "");
+    setPic("studyPic", w);
+    var bw = $("studyWord");
+    if (showWord) { bw.textContent = w.word; bw.className = "bigword"; }
+    else { bw.textContent = w.word.split("").map(function () { return "_"; }).join(" "); bw.className = "bigword hidden"; }
+    $("studySentence").textContent = showWord ? w.sentence : hideInSentence(w.sentence, w.word);
+    $("toggleWord").textContent = showWord ? "Hide word" : "Show word";
+    $("studyPrev").disabled = index === 0;
+    $("studyNext").disabled = index >= list.length - 1;
+  }
+
+  /* ---------- practice ---------- */
+  function resetPractice() {
+    $("answer").value = "";
+    $("feedback").innerHTML = "";
+    $("answerBox").hidden = true;
+    $("paperFeedback").innerHTML = "";
+  }
+  function letterDiff(typed, target) {
+    var html = "";
+    for (var i = 0; i < typed.length; i++) {
+      var cls = i >= target.length ? "extra" : (typed[i] === target[i] ? "same" : "wrong");
+      html += '<span class="' + cls + '">' + esc(typed[i]) + "</span>";
+    }
+    return html;
+  }
+  function addTricky(k) {
+    if (progress.tricky.indexOf(k) === -1) progress.tricky.push(k);
+  }
+  function record(w, right) {
+    progress.results[w.key] = right;
+    if (right) {
+      if (pick === "tricky") {
+        progress.tricky = progress.tricky.filter(function (k) { return k !== w.key; });
+      }
+    } else {
+      addTricky(w.key);
+    }
+    save();
+  }
+  function renderPractice(list) {
+    var w = list[index];
+    $("practiceTitle").textContent = "Practice · " + setLabel();
+    if (!w) {
+      $("practiceCount").textContent = "";
+      setPic("practicePic", null);
+      return;
+    }
+    $("practiceCount").textContent = "Word " + (index + 1) + " of " + list.length + (pick === "tricky" ? " · from Set " + w.set : "");
+    setPic("practicePic", w);
+    $("practicePrev").disabled = index === 0;
+    $("practiceNext").disabled = index >= list.length - 1;
+    var correct = 0, done = 0;
+    list.forEach(function (x) {
+      if (progress.results[x.key] === true) correct++;
+      if (progress.results[x.key] !== undefined) done++;
+    });
+    var scoreText = pick === "tricky"
+      ? "Tricky Words left: " + progress.tricky.length
+      : "Score: " + correct + " / " + list.length + " correct";
+    $("score").textContent = scoreText;
+    var fm = $("finishMsg");
+    if (pick !== "tricky" && done === list.length) {
+      fm.hidden = false;
+      fm.textContent = "You finished " + setLabel() + ": " + correct + " / " + list.length + " correct." +
+        (progress.tricky.length ? " Choose Tricky Words to practise the words you missed." : "");
+    } else {
+      fm.hidden = true;
+    }
+  }
+  function checkTyped() {
+    var list = currentList();
+    var w = list[index];
+    if (!w) return;
+    var typed = $("answer").value.trim().toLowerCase().replace(/\s+/g, "");
+    if (!typed) return;
+    var fb = $("feedback");
+    if (typed === w.word.toLowerCase()) {
+      var wasTricky = pick === "tricky";
+      record(w, true);
+      fb.innerHTML = '<div class="feedback ok">Correct! Well done.</div>' +
+        (wasTricky ? '<div class="small">This word is no longer in Tricky Words.</div>' : "");
+      if (wasTricky) {
+        renderSets();
+        renderKey();
+        trickyAdvance(fb.innerHTML);
+        return;
+      }
+    } else {
+      record(w, false);
+      var extra = "";
+      if (typed.length < w.word.length) extra = " The word has " + w.word.length + " letters.";
+      if (typed.length > w.word.length) extra = " Crossed-out letters are extra.";
+      fb.innerHTML = '<div class="feedback bad">Try again.</div><div class="letters">' + letterDiff(typed, w.word.toLowerCase()) +
+        '</div><div class="small">Green letters are right. Red letters are wrong.' + extra + "</div>";
+    }
+    renderSets();
+    renderScoreOnly();
+    renderKey();
+  }
+  function renderScoreOnly() {
+    var list = currentList();
+    var correct = 0, done = 0;
+    list.forEach(function (x) {
+      if (progress.results[x.key] === true) correct++;
+      if (progress.results[x.key] !== undefined) done++;
+    });
+    if (pick === "tricky") {
+      $("score").textContent = "Tricky Words left: " + progress.tricky.length;
+    } else {
+      $("score").textContent = "Score: " + correct + " / " + list.length + " correct";
+      var fm = $("finishMsg");
+      if (done === list.length && list.length) {
+        fm.hidden = false;
+        fm.textContent = "You finished " + setLabel() + ": " + correct + " / " + list.length + " correct." +
+          (progress.tricky.length ? " Choose Tricky Words to practise the words you missed." : "");
+      }
+    }
+  }
+  /* In Tricky Words mode a correct word leaves the list, so the next tricky word moves into its place. */
+  function trickyAdvance(message) {
+    var left = currentList();
+    resetPractice();
+    if (left.length === 0) {
+      pick = "K"; index = 0;
+      render();
+      $("practiceCount").textContent = "Great! No Tricky Words left.";
+      return;
+    }
+    if (index >= left.length) index = 0;
+    render();
+    $("feedback").innerHTML = message + '<div class="small">Next tricky word:</div>';
+  }
+  function markPaper(right) {
+    var list = currentList();
+    var w = list[index];
+    if (!w) return;
+    var wasTricky = pick === "tricky";
+    record(w, right);
+    var pf = $("paperFeedback");
+    if (right) {
+      pf.innerHTML = '<div class="feedback ok">Great! You got it right.</div>' +
+        (wasTricky ? '<div class="small">This word is no longer in Tricky Words.</div>' : "");
+    } else {
+      pf.innerHTML = '<div class="feedback bad">This word is in Tricky Words. Practise it again later.</div>';
+    }
+    renderSets();
+    renderScoreOnly();
+    renderKey();
+    if (right && wasTricky) trickyAdvance(pf.innerHTML);
+  }
+
+
+  /* ---------- Missing Letters & Letter Tiles: shared helpers ---------- */
+  var GAME_NAMES = { missing: "Missing Letters", tiles: "Letter Tiles" };
+  var games = {
+    missing: { keys: [], pos: 0, results: {}, finished: false, started: false, pick: null },
+    tiles: { keys: [], pos: 0, results: {}, finished: false, started: false, pick: null }
+  };
+  var pendingTrickyRemoval = {};
+
+  function listKeys() { return currentList().map(function (w) { return w.key; }); }
+  function sameKeys(a, b) {
+    if (!a || !b || a.length !== b.length) return false;
+    for (var i = 0; i < a.length; i++) if (a[i] !== b[i]) return false;
+    return true;
+  }
+  function startGame(g, force) {
+    var st = games[g];
+    var keys = listKeys();
+    if (!force && st.started && st.pick === pick && (sameKeys(st.keys, keys) || (pick === "tricky" && !st.finished && st.keys.length))) {
+      if (st.pos >= st.keys.length) st.pos = Math.max(0, st.keys.length - 1);
+      return;
+    }
+    st.keys = keys; st.pos = 0; st.results = {}; st.finished = false; st.started = true; st.pick = pick;
+    pendingTrickyRemoval[g] = null;
+    if (g === "missing") loadMissing(); else loadTiles();
+  }
+  function gameWord(g) {
+    var st = games[g];
+    return st.keys.length ? BY_KEY[st.keys[st.pos]] : null;
+  }
+  function gameScore(g) {
+    var st = games[g], right = 0, done = 0;
+    st.keys.forEach(function (k) {
+      if (st.results[k] !== undefined) { done++; if (st.results[k]) right++; }
+    });
+    return { right: right, done: done, total: st.keys.length };
+  }
+  function gameScoreText(g) {
+    var s = gameScore(g);
+    return "Score: " + s.right + " / " + s.total + " correct";
+  }
+  /* Wrong answers go to Tricky Words. A correct answer while practising Tricky Words
+     removes that word, but only when the student moves on, so the feedback stays on screen. */
+  function gameRecord(g, w, right) {
+    var st = games[g];
+    if (st.results[w.key] === undefined) st.results[w.key] = right;
+    if (!right) { addTricky(w.key); save(); pendingTrickyRemoval[g] = null; }
+    else if (pick === "tricky" && progress.tricky.indexOf(w.key) !== -1) { pendingTrickyRemoval[g] = w.key; }
+    renderSets();
+    renderKey();
+  }
+  function applyPendingRemoval(g) {
+    var k = pendingTrickyRemoval[g];
+    pendingTrickyRemoval[g] = null;
+    if (!k || pick !== "tricky") return;
+    progress.tricky = progress.tricky.filter(function (x) { return x !== k; });
+    save();
+  }
+  function gameNext(g) {
+    var st = games[g];
+    applyPendingRemoval(g);
+    if (st.pos >= st.keys.length - 1) {
+      st.finished = true;
+    } else {
+      st.pos++;
+      if (g === "missing") loadMissing(); else loadTiles();
+    }
+    render();
+  }
+  function switchMode(next) {
+    mode = next;
+    resetPractice();
+    render();
+    window.scrollTo(0, 0);
+  }
+  function renderSummary(g) {
+    var st = games[g];
+    var box = $(g + "Summary");
+    var s = gameScore(g);
+    var missed = st.keys.filter(function (k) { return st.results[k] === false; }).map(function (k) { return BY_KEY[k].word; });
+    var label = st.pick === "tricky" ? "Tricky Words" : "Set " + st.pick;
+    var msg = s.right === s.total && s.total ? "Perfect! Well done!" :
+      (s.right >= Math.ceil(s.total * 0.7) ? "Good job! Keep practising." : "Keep practising. You can do it!");
+    var other = g === "missing" ? "tiles" : "missing";
+    var html = '<h2>' + GAME_NAMES[g] + ' · ' + esc(label) + '</h2>' +
+      '<div class="sumscore">' + s.right + ' / ' + s.total + '</div>' +
+      '<p class="summsg">' + msg + '</p>' +
+      (missed.length ? '<p class="missed">Words to practise again: <b>' + missed.map(esc).join(", ") + '</b></p>' : "") +
+      '<div class="row"><button type="button" class="primary" data-sum="retry">Try this set again</button></div>' +
+      '<div class="row"><button type="button" data-sum="' + other + '">' + GAME_NAMES[other] + '</button>' +
+      '<button type="button" data-sum="practice">Practice</button></div>' +
+      '<div class="row"><button type="button" data-sum="sets">Choose another set</button></div>';
+    box.innerHTML = html;
+    var btns = box.querySelectorAll("button");
+    for (var i = 0; i < btns.length; i++) {
+      (function (b) {
+        b.onclick = function () {
+          var a = b.getAttribute("data-sum");
+          if (a === "retry") { startGame(g, true); render(); return; }
+          if (a === "sets") {
+            startGame(g, true);
+            render();
+            var top = $("sets").getBoundingClientRect().top + window.pageYOffset - 12;
+            window.scrollTo(0, Math.max(0, top));
+            return;
+          }
+          startGame(g, true);
+          switchMode(a);
+        };
+      })(btns[i]);
+    }
+  }
+  function renderGameShell(g) {
+    var st = games[g];
+    $(g + "Play").hidden = st.finished;
+    $(g + "Summary").hidden = !st.finished;
+    if (st.finished) { renderSummary(g); return false; }
+    return true;
+  }
+  function gameCountText(g, w) {
+    var st = games[g];
+    return (st.pos + 1) + " / " + st.keys.length + (st.pick === "tricky" ? " · from Set " + w.set : "");
+  }
+
+  /* ---------- Missing Letters ---------- */
+  var DIGRAPHS = ["ph", "ch", "sh", "th", "qu", "oo", "ea", "ou", "ie", "ei", "ck"];
+  var miss = { key: null, blanks: [], hinted: {}, checked: false, right: false, inputs: {} };
+
+  function blankCount(len) {
+    if (len <= 3) return 1;
+    if (len <= 5) return 2;
+    if (len <= 8) return 3;
+    return 4;
+  }
+  function chooseBlanks(word) {
+    var n = word.length;
+    var count = Math.min(blankCount(n), n - 1);
+    var cand = [];
+    for (var i = 0; i < n; i++) {
+      if (i === 0 && n <= 5) continue;
+      var c = word.charAt(i);
+      var score = 0;
+      if ("aeiou".indexOf(c) !== -1) score += 2;
+      if ((i > 0 && word.charAt(i - 1) === c) || (i < n - 1 && word.charAt(i + 1) === c)) score += 3;
+      for (var d = 0; d < DIGRAPHS.length; d++) {
+        var g = DIGRAPHS[d];
+        if (word.substr(i, 2) === g || (i > 0 && word.substr(i - 1, 2) === g)) { score += 3; break; }
+      }
+      cand.push({ i: i, score: score });
+    }
+    /* highest priority first; ties go to the later letter */
+    cand.sort(function (a, b) { return b.score - a.score || b.i - a.i; });
+    var picked = [];
+    function spread(minGap) {
+      for (var k = 0; k < cand.length && picked.length < count; k++) {
+        var idx = cand[k].i;
+        if (picked.indexOf(idx) !== -1) continue;
+        var ok = picked.every(function (p) { return Math.abs(p - idx) >= minGap; });
+        if (ok) picked.push(idx);
+      }
+    }
+    spread(2);
+    spread(1);
+    return picked.sort(function (a, b) { return a - b; });
+  }
+  function loadMissing() {
+    var w = gameWord("missing");
+    miss = { key: w ? w.key : null, blanks: w ? chooseBlanks(w.word) : [], hinted: {}, checked: false, right: false, inputs: {} };
+  }
+  function missingBlankInputs() {
+    return miss.blanks.map(function (i) { return miss.inputs[i]; }).filter(Boolean);
+  }
+  function focusBlank(pos) {
+    var ins = missingBlankInputs();
+    if (pos < 0 || pos >= ins.length) return;
+    try { ins[pos].focus({ preventScroll: true }); } catch (e) { ins[pos].focus(); }
+    try { ins[pos].select(); } catch (e) { /* ignore */ }
+  }
+  function buildMissingRow(w) {
+    var row = $("missingRow");
+    row.className = "lrow" + (w.word.length >= 10 ? " tight" : w.word.length >= 8 ? " compact" : "");
+    row.innerHTML = "";
+    miss.inputs = {};
+    for (var i = 0; i < w.word.length; i++) {
+      if (miss.blanks.indexOf(i) === -1) {
+        var g = document.createElement("span");
+        g.className = "lbox given";
+        g.textContent = w.word.charAt(i);
+        row.appendChild(g);
+      } else {
+        var inp = document.createElement("input");
+        inp.type = "text";
+        inp.className = "lbox blank";
+        inp.maxLength = 1;
+        inp.setAttribute("autocomplete", "off");
+        inp.setAttribute("autocorrect", "off");
+        inp.setAttribute("autocapitalize", "none");
+        inp.setAttribute("spellcheck", "false");
+        inp.setAttribute("inputmode", "text");
+        inp.setAttribute("aria-label", "Missing letter " + (i + 1));
+        inp.setAttribute("data-pos", String(i));
+        if (miss.hinted[i]) { inp.value = w.word.charAt(i); inp.className += " hinted"; }
+        row.appendChild(inp);
+        miss.inputs[i] = inp;
+        bindBlank(inp);
+      }
+    }
+  }
+  function bindBlank(inp) {
+    inp.addEventListener("input", function () {
+      if (miss.checked) return;
+      var v = inp.value.toLowerCase().replace(/[^a-z]/g, "");
+      inp.value = v.slice(-1);
+      inp.classList.remove("hinted");
+      var ins = missingBlankInputs();
+      var at = ins.indexOf(inp);
+      if (inp.value) {
+        /* next empty blank, else next blank */
+        var next = -1;
+        for (var k = at + 1; k < ins.length; k++) if (!ins[k].value) { next = k; break; }
+        if (next === -1 && at + 1 < ins.length) next = at + 1;
+        if (next !== -1) focusBlank(next);
+      }
+      if ($("missingFeedback").textContent.indexOf("Fill in") !== -1) $("missingFeedback").innerHTML = "";
+    });
+    inp.addEventListener("keydown", function (e) {
+      if (miss.checked) { if (e.key === "Enter") { e.preventDefault(); } return; }
+      var ins = missingBlankInputs();
+      var at = ins.indexOf(inp);
+      if (e.key === "Backspace") {
+        e.preventDefault();
+        if (inp.value) { inp.value = ""; inp.classList.remove("hinted"); }
+        else if (at > 0) { ins[at - 1].value = ""; ins[at - 1].classList.remove("hinted"); focusBlank(at - 1); }
+      } else if (e.key === "ArrowLeft") {
+        e.preventDefault(); focusBlank(at - 1);
+      } else if (e.key === "ArrowRight") {
+        e.preventDefault(); focusBlank(at + 1);
+      } else if (e.key === "Enter") {
+        e.preventDefault(); checkMissing();
+      }
+    });
+    inp.addEventListener("focus", function () { try { inp.select(); } catch (e) { /* ignore */ } });
+  }
+  function renderMissing() {
+    var st = games.missing;
+    if (!renderGameShell("missing")) return;
+    var w = gameWord("missing");
+    $("missingTitle").textContent = "Missing Letters · " + (st.pick === "tricky" ? "Tricky Words" : "Set " + st.pick);
+    if (!w) { $("missingCount").textContent = ""; setPic("missingPic", null); return; }
+    if (miss.key !== w.key) loadMissing();
+    $("missingCount").textContent = gameCountText("missing", w);
+    setPic("missingPic", w);
+    buildMissingRow(w);
+    if (miss.checked) showMissingResult(w, false);
+    else {
+      $("missingFeedback").innerHTML = "";
+      $("missingAfter").hidden = true;
+      $("missingHint").disabled = false;
+      $("missingCheck").disabled = false;
+    }
+    $("missingScore").textContent = gameScoreText("missing");
+  }
+  function showMissingResult(w, focusNext) {
+    miss.blanks.forEach(function (i) {
+      var inp = miss.inputs[i];
+      if (!inp) return;
+      inp.disabled = true;
+      inp.classList.remove("hinted");
+      inp.classList.add(inp.value.toLowerCase() === w.word.charAt(i).toLowerCase() ? "good" : "bad");
+    });
+    var fb = $("missingFeedback");
+    if (miss.right) {
+      fb.innerHTML = '<div class="feedback ok">Correct! Well done.</div>';
+    } else {
+      fb.innerHTML = '<div class="feedback bad">Not quite. Try again!</div>' +
+        '<div class="answer-reveal"><small>Correct spelling:</small>' + esc(w.word) + '</div>' +
+        '<div class="small">This word is in Tricky Words.</div>';
+    }
+    $("missingAfter").hidden = false;
+    $("missingTry").hidden = miss.right;
+    $("missingHint").disabled = true;
+    $("missingCheck").disabled = true;
+    var st = games.missing;
+    $("missingNext").textContent = st.pos >= st.keys.length - 1 ? "See score" : "Next";
+    if (focusNext) { try { $("missingNext").focus({ preventScroll: true }); } catch (e) { /* ignore */ } }
+  }
+  function checkMissing() {
+    var w = gameWord("missing");
+    if (!w || miss.checked) return;
+    var ins = missingBlankInputs();
+    var empty = ins.filter(function (x) { return !x.value; });
+    if (empty.length) {
+      $("missingFeedback").innerHTML = '<div class="small">Fill in all the missing letters first.</div>';
+      try { empty[0].focus({ preventScroll: true }); } catch (e) { empty[0].focus(); }
+      return;
+    }
+    var right = miss.blanks.every(function (i) { return miss.inputs[i].value.toLowerCase() === w.word.charAt(i).toLowerCase(); });
+    miss.checked = true;
+    miss.right = right;
+    gameRecord("missing", w, right);
+    showMissingResult(w, true);
+    $("missingScore").textContent = gameScoreText("missing");
+  }
+  function hintMissing() {
+    var w = gameWord("missing");
+    if (!w || miss.checked) return;
+    var ins = missingBlankInputs();
+    var target = null;
+    for (var k = 0; k < ins.length; k++) {
+      var i = Number(ins[k].getAttribute("data-pos"));
+      if (!ins[k].value || ins[k].value.toLowerCase() !== w.word.charAt(i).toLowerCase()) { target = ins[k]; break; }
+    }
+    if (!target) return;
+    var pos = Number(target.getAttribute("data-pos"));
+    target.value = w.word.charAt(pos);
+    target.classList.add("hinted");
+    $("missingFeedback").innerHTML = "";
+    miss.hinted[pos] = true;
+    var nextEmpty = -1;
+    for (var j = 0; j < ins.length; j++) if (!ins[j].value) { nextEmpty = j; break; }
+    if (nextEmpty !== -1) focusBlank(nextEmpty);
+  }
+  function tryAgainMissing() {
+    var w = gameWord("missing");
+    if (!w) return;
+    miss.checked = false;
+    miss.right = false;
+    miss.hinted = {};
+    renderMissing();
+    focusBlank(0);
+  }
+
+  /* ---------- Letter Tiles ---------- */
+  var tiles = { key: null, bank: [], slots: [], checked: false, right: false };
+
+  function shuffleArr(a) {
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+  function loadTiles() {
+    var w = gameWord("tiles");
+    tiles = { key: w ? w.key : null, bank: [], slots: [], checked: false, right: false };
+    if (!w) return;
+    var letters = w.word.split("");
+    var order = letters.map(function (ch, i) { return { id: i, letter: ch, used: false }; });
+    var tries = 0;
+    do { shuffleArr(order); tries++; } while (tries < 20 && order.map(function (t) { return t.letter; }).join("") === w.word && w.word.length > 1 &&
+      w.word.split("").some(function (c) { return c !== w.word.charAt(0); }));
+    tiles.bank = order;
+    tiles.slots = letters.map(function () { return null; });
+  }
+  function tileById(id) {
+    for (var i = 0; i < tiles.bank.length; i++) if (tiles.bank[i].id === id) return tiles.bank[i];
+    return null;
+  }
+  function drawTiles(w) {
+    var slots = $("tilesSlots");
+    slots.className = "lrow" + (w.word.length >= 10 ? " tight" : w.word.length >= 8 ? " compact" : "");
+    slots.innerHTML = "";
+    tiles.slots.forEach(function (id, s) {
+      var b = document.createElement("button");
+      b.type = "button";
+      var t = id === null ? null : tileById(id);
+      b.className = "lbox slot" + (t ? " filled" : "");
+      b.textContent = t ? t.letter : "";
+      b.setAttribute("data-slot", String(s));
+      b.setAttribute("aria-label", t ? "Letter " + t.letter + ", tap to remove" : "Empty space " + (s + 1));
+      if (tiles.checked) {
+        b.disabled = true;
+        if (t) b.classList.add(t.letter.toLowerCase() === w.word.charAt(s).toLowerCase() ? "good" : "bad");
+        else b.classList.add("bad");
+      } else if (!t) {
+        b.disabled = true;
+      } else {
+        b.onclick = function () { removeSlot(s); };
+      }
+      slots.appendChild(b);
+    });
+    var bank = $("tilesBank");
+    bank.innerHTML = "";
+    bank.hidden = tiles.checked;
+    var left = 0;
+    tiles.bank.forEach(function (t) {
+      if (t.used) return;
+      left++;
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "tile";
+      b.textContent = t.letter;
+      b.setAttribute("data-tile", String(t.id));
+      b.setAttribute("aria-label", "Letter " + t.letter);
+      if (tiles.checked) b.disabled = true;
+      else b.onclick = function () { placeTile(t.id); };
+      bank.appendChild(b);
+    });
+    if (!left) {
+      var e = document.createElement("span");
+      e.className = "empty";
+      e.textContent = tiles.checked ? "" : "All letters used. Press Check.";
+      bank.appendChild(e);
+    }
+  }
+  function placeTile(id) {
+    if (tiles.checked) return;
+    var t = tileById(id);
+    if (!t || t.used) return;
+    var open = tiles.slots.indexOf(null);
+    if (open === -1) return;
+    t.used = true;
+    tiles.slots[open] = id;
+    $("tilesFeedback").innerHTML = "";
+    drawTiles(gameWord("tiles"));
+  }
+  function removeSlot(s) {
+    if (tiles.checked) return;
+    var id = tiles.slots[s];
+    if (id === null) return;
+    tileById(id).used = false;
+    tiles.slots[s] = null;
+    $("tilesFeedback").innerHTML = "";
+    drawTiles(gameWord("tiles"));
+  }
+  function removeLastTile() {
+    for (var s = tiles.slots.length - 1; s >= 0; s--) {
+      if (tiles.slots[s] !== null) { removeSlot(s); return; }
+    }
+  }
+  function clearTiles() {
+    if (tiles.checked) return;
+    tiles.bank.forEach(function (t) { t.used = false; });
+    tiles.slots = tiles.slots.map(function () { return null; });
+    $("tilesFeedback").innerHTML = "";
+    drawTiles(gameWord("tiles"));
+  }
+  function tilesAnswer() {
+    return tiles.slots.map(function (id) { return id === null ? "" : tileById(id).letter; }).join("");
+  }
+  function checkTiles() {
+    var w = gameWord("tiles");
+    if (!w || tiles.checked) return;
+    if (tiles.slots.indexOf(null) !== -1) {
+      $("tilesFeedback").innerHTML = '<div class="small">Use all the letters first.</div>';
+      return;
+    }
+    var right = tilesAnswer().toLowerCase() === w.word.toLowerCase();
+    tiles.checked = true;
+    tiles.right = right;
+    gameRecord("tiles", w, right);
+    renderTiles();
+    try { $("tilesNext").focus({ preventScroll: true }); } catch (e) { /* ignore */ }
+  }
+  function renderTiles() {
+    var st = games.tiles;
+    if (!renderGameShell("tiles")) return;
+    var w = gameWord("tiles");
+    $("tilesTitle").textContent = "Letter Tiles · " + (st.pick === "tricky" ? "Tricky Words" : "Set " + st.pick);
+    if (!w) { $("tilesCount").textContent = ""; setPic("tilesPic", null); return; }
+    if (tiles.key !== w.key) loadTiles();
+    $("tilesCount").textContent = gameCountText("tiles", w);
+    setPic("tilesPic", w);
+    drawTiles(w);
+    $("tilesClear").disabled = tiles.checked;
+    $("tilesCheck").disabled = tiles.checked;
+    var fb = $("tilesFeedback");
+    if (tiles.checked) {
+      if (tiles.right) fb.innerHTML = '<div class="feedback ok">Correct! Well done.</div>';
+      else fb.innerHTML = '<div class="feedback bad">Not quite. Look at the letters.</div>' +
+        '<div class="answer-reveal"><small>Correct spelling:</small>' + esc(w.word) + '</div>' +
+        '<div class="small">This word is in Tricky Words.</div>';
+      $("tilesAfter").hidden = false;
+      $("tilesNext").textContent = st.pos >= st.keys.length - 1 ? "See score" : "Next";
+    } else {
+      if (fb.textContent.indexOf("Use all") === -1) fb.innerHTML = "";
+      $("tilesAfter").hidden = true;
+    }
+    $("tilesScore").textContent = gameScoreText("tiles");
+  }
+  document.addEventListener("keydown", function (e) {
+    if (mode !== "tiles" || games.tiles.finished || tiles.checked) return;
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    var tag = e.target && e.target.tagName;
+    if (tag === "INPUT" || tag === "TEXTAREA") return;
+    if (e.key === "Backspace") { e.preventDefault(); removeLastTile(); return; }
+    if (e.key === "Enter") {
+      if (tag === "BUTTON" && e.target.id !== "tilesCheck") return;
+      e.preventDefault(); checkTiles(); return;
+    }
+    if (e.key && e.key.length === 1 && /[a-z]/i.test(e.key)) {
+      var ch = e.key.toLowerCase();
+      for (var i = 0; i < tiles.bank.length; i++) {
+        if (!tiles.bank[i].used && tiles.bank[i].letter.toLowerCase() === ch.toLowerCase()) { e.preventDefault(); placeTile(tiles.bank[i].id); return; }
+      }
+    }
+  });
+
+  /* ---------- answer key ---------- */
+  function renderKey() {
+    var body = $("keyBody");
+    var rows = "";
+    if (pick === "tricky") {
+      var tw = currentList();
+      if (!tw.length) { body.innerHTML = "<p>No Tricky Words.</p>"; return; }
+      tw.forEach(function (w) {
+        rows += "<tr><td>" + esc(w.set + " · " + w.n) + "</td><td><b>" + esc(w.word) + "</b></td><td>" + esc(w.sentence) + "</td></tr>";
+      });
+      body.innerHTML = "<table><tr><th>Set</th><th>Word</th><th>Sentence</th></tr>" + rows + "</table>";
+      return;
+    }
+    SETS[pick].forEach(function (pair, i) {
+      rows += "<tr><td>" + (i + 1) + ".</td><td><b>" + esc(pair[0]) + "</b></td><td>" + esc(pair[1]) + "</td></tr>";
+    });
+    body.innerHTML = "<table><tr><th>#</th><th>Set " + pick + "</th><th>Sentence</th></tr>" + rows + "</table>";
+  }
+
+  /* ---------- main render ---------- */
+  function render() {
+    renderSets();
+    var list = currentList();
+    if (index >= list.length) index = Math.max(0, list.length - 1);
+    var modeButtons = $("modes").querySelectorAll("button");
+    for (var i = 0; i < modeButtons.length; i++) {
+      var on = modeButtons[i].getAttribute("data-mode") === mode;
+      modeButtons[i].className = on ? "on" : "";
+      modeButtons[i].setAttribute("aria-pressed", on ? "true" : "false");
+    }
+    var hints = {
+      study: "Look at the word, listen, say it, then hide it and try to spell it.",
+      missing: "Listen, then type the missing letters. Words you miss go to Tricky Words.",
+      tiles: "Listen, then tap the letter tiles to spell the word. Words you miss go to Tricky Words.",
+      practice: "Listen, then type the word or write it on paper. Words you miss go to Tricky Words."
+    };
+    $("modeHint").textContent = hints[mode] || hints.study;
+    $("studyCard").hidden = mode !== "study";
+    $("practiceCard").hidden = mode !== "practice";
+    $("missingCard").hidden = mode !== "missing";
+    $("tilesCard").hidden = mode !== "tiles";
+    if (mode === "study") renderStudy(list);
+    else if (mode === "missing") { startGame("missing"); renderMissing(); }
+    else if (mode === "tiles") { startGame("tiles"); renderTiles(); }
+    else renderPractice(list);
+    renderKey();
+  }
+
+  function move(step) {
+    var list = currentList();
+    var next = index + step;
+    if (next < 0 || next >= list.length) return;
+    index = next;
+    resetPractice();
+    render();
+  }
+
+
+  /* ---------- Stage selection ---------- */
+  function showHome() {
+    stage = null;
+    $("homeView").hidden = false;
+    $("appView").hidden = true;
+    $("pageSub").textContent = "Stage 1 · Stage 2 · Stage 3";
+    document.title = "Mister Quý English – Spelling Bee Practice";
+    try { player.pause(); } catch (e) { /* ignore */ }
+    window.scrollTo(0, 0);
+  }
+  function openStage(n) {
+    stage = String(n);
+    SETS = STAGE_SETS[stage];
+    STORE = STORE_PREFIX + stage + "_v1";
+    buildWords();
+    progress = { results: {}, tricky: [] };
+    load();
+    pick = "K"; index = 0; mode = "study"; showWord = true;
+    games.missing.started = false;
+    games.tiles.started = false;
+    pendingTrickyRemoval.missing = null;
+    pendingTrickyRemoval.tiles = null;
+    resetPractice();
+    $("homeView").hidden = true;
+    $("appView").hidden = false;
+    $("stagePill").textContent = "Stage " + stage;
+    $("pageSub").textContent = "Stage " + stage + " · 50 words in Sets K–O";
+    document.title = "Stage " + stage + " Spelling Bee Practice · Mister Quý English";
+    render();
+    window.scrollTo(0, 0);
+  }
+  function stageFromHash() {
+    var m = /^#stage-?([123])$/i.exec(window.location.hash || "");
+    return m ? m[1] : null;
+  }
+  function routeFromHash() {
+    var n = stageFromHash();
+    if (n) { if (stage !== n) openStage(n); }
+    else if (stage !== null || $("appView").hidden === false) showHome();
+    else showHome();
+  }
+  var stageButtons = document.querySelectorAll(".stagebtn");
+  for (var sb = 0; sb < stageButtons.length; sb++) {
+    (function (b) {
+      b.onclick = function () {
+        var n = b.getAttribute("data-stage");
+        if (stageFromHash() === n) openStage(n); else window.location.hash = "stage" + n;
+      };
+    })(stageButtons[sb]);
+  }
+  $("backStages").onclick = function () {
+    if (stageFromHash()) { history.pushState("", document.title, window.location.pathname + window.location.search); }
+    showHome();
+  };
+  window.addEventListener("hashchange", routeFromHash);
+
+  /* ---------- events ---------- */
+  var modeButtons = $("modes").querySelectorAll("button");
+  for (var m = 0; m < modeButtons.length; m++) {
+    (function (b) {
+      b.onclick = function () { mode = b.getAttribute("data-mode"); resetPractice(); render(); };
+    })(modeButtons[m]);
+  }
+  $("studyListen").onclick = function () { playWord(currentList()[index]); };
+  $("missingListen").onclick = function () { playWord(gameWord("missing")); };
+  $("tilesListen").onclick = function () { playWord(gameWord("tiles")); };
+  $("missingCheck").onclick = checkMissing;
+  $("missingHint").onclick = hintMissing;
+  $("missingTry").onclick = tryAgainMissing;
+  $("missingNext").onclick = function () { gameNext("missing"); };
+  $("tilesCheck").onclick = checkTiles;
+  $("tilesClear").onclick = clearTiles;
+  $("tilesNext").onclick = function () { gameNext("tiles"); };
+  $("practiceListen").onclick = function () { playWord(currentList()[index]); };
+  $("toggleWord").onclick = function () { showWord = !showWord; render(); };
+  $("studyPrev").onclick = function () { move(-1); };
+  $("studyNext").onclick = function () { move(1); };
+  $("practicePrev").onclick = function () { move(-1); };
+  $("practiceNext").onclick = function () { move(1); };
+  $("checkBtn").onclick = checkTyped;
+  $("answer").addEventListener("keydown", function (e) {
+    if (e.key === "Enter") { e.preventDefault(); checkTyped(); }
+  });
+  $("answer").addEventListener("input", function () {
+    if ($("feedback").innerHTML && $("feedback").textContent.indexOf("Correct") === -1) $("feedback").innerHTML = "";
+  });
+  $("showAnswer").onclick = function () {
+    var w = currentList()[index];
+    if (!w) return;
+    $("answerWord").textContent = w.word;
+    $("answerSentence").textContent = w.sentence;
+    $("paperFeedback").innerHTML = "";
+    $("answerBox").hidden = false;
+  };
+  $("gotRight").onclick = function () { markPaper(true); };
+  $("needPractice").onclick = function () { markPaper(false); };
+  $("resetBtn").onclick = function () {
+    if (!window.confirm("Reset all scores and Tricky Words?")) return;
+    progress = { results: {}, tricky: [] };
+    save();
+    pick = "K"; index = 0;
+    games.missing.started = false;
+    games.tiles.started = false;
+    resetPractice();
+    render();
+  };
+
+  routeFromHash();
+  window.SB_APP = { ALL: ALL, chooseBlanks: chooseBlanks, STAGE_SETS: STAGE_SETS, openStage: openStage };
+})();
+</script>
+</body>
+</html>
